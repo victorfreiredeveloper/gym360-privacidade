@@ -1,13 +1,12 @@
 # Política de privacidade do Gym360
 
 **App:** Gym360 (versão para Android)
-**Responsável pelos dados:** Victor Hugo Freire Pinheiro Pereira (pessoa física), Brasil
-**Contato para assuntos de privacidade:** vh.forever@gmail.com
-**Última atualização:** 12/12/2026
+**Desenvolvedor e contato para privacidade:** Victor Hugo Freire Pinheiro Pereira (pessoa física), Brasil, vh.forever@gmail.com
+**Última atualização:** 13/12/2026
 
 ## 1. Resumo
 
-O app guarda os seus dados **somente no seu aparelho**. Ele não tem conta, não tem servidor e não envia os seus dados pela internet. A versão publicada não pede permissão de internet.
+O app guarda os seus dados **somente no seu aparelho**. Ele não tem conta, não tem servidor e não envia os seus dados pela internet. A versão publicada não pede permissão de internet. O tratamento acontece no seu aparelho: o desenvolvedor não tem acesso aos seus dados.
 
 ## 2. Dados que o app guarda no aparelho
 
@@ -25,6 +24,8 @@ Só o que você mesmo informa:
 
 Parte desses dados é **dado pessoal sensível de saúde** segundo a Lei Geral de Proteção de Dados (Lei 13.709/2018).
 
+**Base legal:** o seu consentimento, dado de forma específica e destacada no cadastro (LGPD, art. 11, I). Ao ligar o módulo de GLP-1, o app pede um novo consentimento. O app guarda no aparelho a data e a versão do aceite. Você pode retirar o consentimento a qualquer momento, apagando os dados em **Meus dados** ou desligando o módulo GLP-1.
+
 ## 3. Para que os dados são usados
 
 Para mostrar a você os seus próprios registros, cálculos, gráficos, lembretes e relatórios. O app não usa os dados para publicidade, não cria perfil comercial e não os compartilha com ninguém.
@@ -37,6 +38,10 @@ O app não compartilha dados. Os dados só saem do aparelho quando **você** dec
 - **Gerar o relatório em PDF** e compartilhar pelo aplicativo que escolher.
 
 Depois que o arquivo sai do app, ele fica sob as regras do lugar para onde você o enviou.
+
+**Estatísticas anônimas da Google Play:** a Google, como dona da loja, pode coletar por conta própria dados anônimos de uso e de falhas do app (por exemplo, o Android vitals). Isso é feito pela Google, não pelo app, e não inclui os seus registros de saúde.
+
+**Notificações e widgets:** lembretes e widgets da tela inicial podem mostrar informações de saúde (como água, jejum ou data da dose) na tela do aparelho. Quem pegar o aparelho desbloqueado pode ver. Você pode desligar os lembretes e tirar os widgets quando quiser.
 
 ## 5. Permissões do aparelho
 
@@ -59,7 +64,7 @@ Até você apagar. Na tela **Meus dados** você pode apagar tudo de uma vez. Des
 
 ## 7. Seus direitos
 
-Você pode ver, corrigir, exportar e apagar os seus dados direto no app, sem pedir a ninguém. Para outras dúvidas sobre privacidade, use o contato acima.
+Como os dados ficam só no seu aparelho, você exerce os direitos do art. 18 da LGPD direto no app, sem pedir a ninguém: confirmar que há tratamento, acessar, corrigir, exportar (portabilidade), apagar os dados e revogar o consentimento. Para outras dúvidas sobre privacidade, use o contato acima.
 
 ## 8. Menores de idade
 
@@ -67,7 +72,7 @@ O app é para adultos (18 anos ou mais) e não é dirigido a crianças ou adoles
 
 ## 9. Aviso de saúde
 
-O app não é dispositivo médico, não faz diagnóstico, não avalia valores de pressão e não sugere, calcula ou ajusta dose de medicamento. Ele não substitui a orientação de profissional de saúde.
+O app não é dispositivo médico, não faz diagnóstico, não avalia valores de pressão e não sugere, calcula ou ajusta dose de medicamento. Ele não substitui a orientação de profissional de saúde. Converse com um profissional antes de mudar dieta ou treino, principalmente se você estiver grávida ou amamentando, tiver diabetes, doença renal ou cardíaca ou histórico de transtorno alimentar. Pare o treino se sentir dor, tontura ou falta de ar.
 
 ## 10. Conteúdo de terceiros
 
@@ -75,4 +80,4 @@ Parte das ilustrações de exercícios é de Everkinetic, licença CC BY-SA 3.0.
 
 ## 11. Mudanças nesta política
 
-Se a política mudar, a data de atualização muda e a nova versão fica disponível no app e na página da loja.
+Se a política mudar, a data de atualização muda e a nova versão fica disponível no app e na página da loja. Se uma mudança futura exigir novo consentimento (por exemplo, nova coleta de dados), o app pedirá o seu aceite antes.
