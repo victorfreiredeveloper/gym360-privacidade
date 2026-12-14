@@ -14,17 +14,16 @@ Só o que você mesmo informa:
 
 - **Perfil:** objetivo, sexo, data de nascimento, altura, peso, peso desejado, nível de atividade, local de treino e dias de treino por semana.
 - **Treino:** plano, treinos feitos, séries, cargas, esforço percebido, anotações e atividades aeróbicas.
-- **Corpo:** peso, medidas, percentual de gordura, fotos de evolução, pressão arterial e batimentos.
+- **Corpo:** peso, medidas, percentual de gordura, fotos de evolução e as medições que você mesmo criar (nome, unidade, valores e datas).
 - **Alimentação:** alimentos cadastrados, refeições, receitas suas, cardápio da semana e lista de compras. A tabela de alimentos e as receitas prontas que já vêm no app não são dados seus: são conteúdo do próprio app, igual para todo mundo.
 - **Água e jejum:** quantidades, horários e metas.
-- **Tratamento com GLP-1, se você ligar esse módulo:** nome do medicamento, dose escrita por você, datas e locais de aplicação e sintomas.
 - **Diário, conquistas e desafios.**
-- **Preferências:** unidades, lembretes, voz no treino e bloqueio do app.
-- **Widgets da tela inicial:** uma cópia mínima (água do dia, estado do jejum e data da próxima dose) fica guardada no aparelho para os widgets mostrarem. Com o bloqueio do app ligado, a data da dose não aparece. "Apagar tudo" esvazia os widgets.
+- **Preferências e lembretes:** unidades, os lembretes que você criar (título, horário e dias), voz no treino e bloqueio do app.
+- **Widgets da tela inicial:** uma cópia mínima (água do dia e estado do jejum) fica guardada no aparelho para os widgets mostrarem. "Apagar tudo" esvazia os widgets.
 
 Parte desses dados é **dado pessoal sensível de saúde** segundo a Lei Geral de Proteção de Dados (Lei 13.709/2018).
 
-**Base legal:** o seu consentimento, dado de forma específica e destacada no cadastro (LGPD, art. 11, I). Ao ligar o módulo de GLP-1, o app pede um novo consentimento. O app guarda no aparelho a data e a versão do aceite. Você pode retirar o consentimento a qualquer momento, apagando os dados em **Meus dados** ou desligando o módulo GLP-1.
+**Base legal:** o seu consentimento, dado de forma específica e destacada no cadastro (LGPD, art. 11, I). O app guarda no aparelho a data e a versão do aceite. Você pode retirar o consentimento a qualquer momento, apagando os dados em **Meus dados**.
 
 ## 3. Para que os dados são usados
 
@@ -41,13 +40,13 @@ Depois que o arquivo sai do app, ele fica sob as regras do lugar para onde você
 
 **Estatísticas anônimas da Google Play:** a Google, como dona da loja, pode coletar por conta própria dados anônimos de uso e de falhas do app (por exemplo, o Android vitals). Isso é feito pela Google, não pelo app, e não inclui os seus registros de saúde.
 
-**Notificações e widgets:** lembretes e widgets da tela inicial podem mostrar informações de saúde (como água, jejum ou data da dose) na tela do aparelho. Quem pegar o aparelho desbloqueado pode ver. Você pode desligar os lembretes e tirar os widgets quando quiser.
+**Notificações e widgets:** lembretes e widgets da tela inicial podem mostrar informações de saúde (como água, jejum ou o texto dos lembretes que você criar) na tela do aparelho. Quem pegar o aparelho desbloqueado pode ver. Você pode desligar os lembretes e tirar os widgets quando quiser.
 
 ## 5. Permissões do aparelho
 
 | Permissão | Para quê | Obrigatória? |
 |---|---|---|
-| Notificações | Lembretes de água, treino, refeição, pesagem, jejum, dose e descanso | Não |
+| Notificações | Lembretes de água, treino, refeição, pesagem, jejum, descanso e os lembretes que você criar | Não |
 | Reagendar ao ligar o aparelho | Manter os lembretes depois de reiniciar | Vem com os lembretes |
 | Câmera e galeria | Fotos de evolução, guardadas só no app, e leitura de código de barras de alimentos, feita no aparelho sem gravar nem enviar a imagem | Não |
 | Passos (Health Connect, só leitura) | Mostrar seus passos dos últimos 7 dias. Só é lido depois que você toca em Conectar; os passos não são gravados no app, não entram na cópia nem nos relatórios, e você pode desconectar a qualquer momento | Não |
@@ -72,7 +71,7 @@ O app é para adultos (18 anos ou mais) e não é dirigido a crianças ou adoles
 
 ## 9. Aviso de saúde
 
-O app não é dispositivo médico, não faz diagnóstico, não avalia valores de pressão e não sugere, calcula ou ajusta dose de medicamento. Ele não substitui a orientação de profissional de saúde. Converse com um profissional antes de mudar dieta ou treino, principalmente se você estiver grávida ou amamentando, tiver diabetes, doença renal ou cardíaca ou histórico de transtorno alimentar. Pare o treino se sentir dor, tontura ou falta de ar.
+O app não é dispositivo médico, não faz diagnóstico e não avalia nem interpreta as medições que você registra. Ele não substitui a orientação de profissional de saúde. Converse com um profissional antes de mudar dieta ou treino, principalmente se você estiver grávida ou amamentando, tiver diabetes, doença renal ou cardíaca ou histórico de transtorno alimentar. Pare o treino se sentir dor, tontura ou falta de ar.
 
 ## 10. Conteúdo de terceiros
 
